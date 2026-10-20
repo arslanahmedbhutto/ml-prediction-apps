@@ -24,6 +24,8 @@ from sklearn.preprocessing import StandardScaler
 
 from ml_apps.tasks import FIGURES_DIR, MODELS_DIR, REPORTS_DIR, SEED, TASKS, Task
 
+import utils.transport
+import utils.session
 SURFACE, INK, INK_2, GRID, MUTED = "#fcfcfb", "#0b0b0b", "#52514e", "#e4e3df", "#b9b8b2"
 BLUE, ORANGE = "#2a78d6", "#eb6834"
 plt.rcParams.update({
